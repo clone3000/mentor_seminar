@@ -21,7 +21,7 @@ minikube   Ready    control-plane   23m   v1.37.0
 
 ## Задание 3. Deployment
 
-- NAME                            READY   STATUS    RESTARTS   AGE
+NAME                            READY   STATUS    RESTARTS   AGE
 pod/calc-app-6f4d77fd67-h845f   1/1     Running   0          42s
 pod/calc-app-6f4d77fd67-lvkbs   1/1     Running   0          42s
 pod/calc-app-6f4d77fd67-wwqlv   1/1     Running   0          42s
@@ -31,8 +31,8 @@ deployment.apps/calc-app   3/3     3            3           42s
 
 NAME                                  DESIRED   CURRENT   READY   AGE
 replicaset.apps/calc-app-6f4d77fd67   3         3         3       42s
-- calc-app: Deployment; 6f4d77fd67: ReplicaSet; wwqlv: хеш Pods. 
-- REVISION  CHANGE-CAUSE
+calc-app: Deployment; 6f4d77fd67: ReplicaSet; wwqlv: хеш Pods. 
+REVISION  CHANGE-CAUSE
 2         <none>
 3         <none>?
 
